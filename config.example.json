@@ -1,0 +1,30 @@
+{
+  "scopes": [
+    "https://www.googleapis.com/auth/gmail.readonly",
+    "https://www.googleapis.com/auth/gmail.modify"
+  ],
+  "phishing_detection": {
+    "urgency_keywords": true,
+    "suspicious_links": true,
+    "sender_mismatch": true,
+    "credential_requests": true,
+    "min_confidence_score": 0.4
+  },
+  "llm": {
+    "enabled": false,
+    "provider": "openai",
+    "strategy": "combine",
+    "api_key": null,
+    "base_url": null,
+    "model": "gpt-4o-mini",
+    "min_confidence": 0.5
+  },
+  "background_monitoring": {
+    "enabled": false,
+    "interval_minutes": 5,
+    "max_emails_per_run": 200
+  },
+  "scan_label": "SPAM",
+  "auto_move_to_spam": false,
+  "dry_run": false
+}

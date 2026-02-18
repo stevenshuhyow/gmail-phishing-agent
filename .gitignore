@@ -1,0 +1,8 @@
+credentials.json
+token.json
+config.json
+.venv/
+__pycache__/
+*.pyc
+phishing_inbox_log.json
+data/
